@@ -50,3 +50,4 @@ jobs:
           path: |
             build/TripMode-unsigned.ipa
             build/TripMode.xcarchive
+

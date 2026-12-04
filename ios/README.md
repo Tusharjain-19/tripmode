@@ -71,3 +71,4 @@ ios/
 If building from Windows or Linux, the project includes `.github/workflows/ios-build.yml`:
 - Runs automatically on push to `ios/**` on a cloud `macos-14` runner.
 - Archives the Xcode project and exports `TripMode-unsigned.ipa` and `TripMode.xcarchive` downloadable directly from the GitHub Actions tab.
+

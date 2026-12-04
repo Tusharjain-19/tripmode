@@ -76,3 +76,4 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         NotificationCenter.default.removeObserver(self, name: .tripModeOpenUrl, object: nil)
     }
 }
+

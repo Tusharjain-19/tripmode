@@ -377,3 +377,4 @@ class ViewController: UIViewController, WKNavigationDelegate, WKUIDelegate, WKSc
         pathMonitor.cancel()
     }
 }
+

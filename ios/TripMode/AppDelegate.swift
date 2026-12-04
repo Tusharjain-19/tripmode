@@ -85,3 +85,4 @@ class AppDelegate: UIResponder, UIApplicationDelegate, UNUserNotificationCenterD
 extension Notification.Name {
     static let tripModeOpenUrl = Notification.Name("app.tripmode.convoy.openUrl")
 }
+
